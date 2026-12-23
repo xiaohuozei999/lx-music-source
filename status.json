@@ -1,0 +1,362 @@
+{
+  "checkedAt": "2026-12-23 09:20 (北京时间)",
+  "checkedAtIso": "2026-12-23T01:20:23.358Z",
+  "elapsedSec": 48,
+  "quality": "320k",
+  "sample": "周杰伦 - 晴天",
+  "providers": [
+    {
+      "key": "cosmic",
+      "name": "宇宙音源",
+      "file": "vendor/cosmic-v1.0.3.js"
+    },
+    {
+      "key": "qingliang",
+      "name": "轻量音源",
+      "file": "vendor/qingliang-latest.js"
+    },
+    {
+      "key": "suyin",
+      "name": "溯音音源",
+      "file": "vendor/suyin-latest.js"
+    },
+    {
+      "key": "huanyin",
+      "name": "幻音音源",
+      "file": "vendor/huanyin-latest.js"
+    },
+    {
+      "key": "feichangdao",
+      "name": "非常刀",
+      "file": "vendor/feichangdao-latest.js"
+    },
+    {
+      "key": "qdy",
+      "name": "全豆要聚合音源",
+      "file": "vendor/qdy-latest.js"
+    },
+    {
+      "key": "hyw",
+      "name": "HYWmusic公益版",
+      "file": "vendor/hyw-latest.js"
+    },
+    {
+      "key": "xinglan",
+      "name": "星澜聚合音源",
+      "file": "vendor/xinglan-latest.js"
+    },
+    {
+      "key": "xingchen",
+      "name": "星尘音源",
+      "file": "vendor/xingchen-latest.js"
+    }
+  ],
+  "matrix": {
+    "cosmic": {
+      "wy": {
+        "ok": true,
+        "verified": false,
+        "ms": 283,
+        "host": "api.liuyunidc.cn"
+      },
+      "tx": {
+        "ok": true,
+        "verified": true,
+        "ms": 532,
+        "host": "ws.stream.qqmusic.qq.com"
+      },
+      "kw": {
+        "ok": true,
+        "verified": true,
+        "ms": 6020,
+        "host": "ws.stream.qqmusic.qq.com"
+      },
+      "kg": {
+        "ok": true,
+        "verified": true,
+        "ms": 345,
+        "host": "fspc.kugou.com"
+      },
+      "mg": {
+        "ok": true,
+        "verified": true,
+        "ms": 2451,
+        "host": "ws.stream.qqmusic.qq.com"
+      },
+      "qs": {
+        "ok": false,
+        "error": "汽水音乐 320k 无可用链接"
+      }
+    },
+    "qingliang": {
+      "wy": {
+        "ok": false,
+        "error": "当前歌曲未找到可播链接：wwwweb:wy:320k: HTTP 403；wy-yutang:320k: HTTP 500；gd:320k: 该接口无可用歌曲；wy-kangqi:320k: 接口超时；wy-lzm:320k: HTTP 401；same-song:wwwweb:320k: 没有找到歌名、歌手和版本一致"
+      },
+      "tx": {
+        "ok": true,
+        "verified": true,
+        "ms": 1702,
+        "host": "isure6.stream.qqmusic.qq.com"
+      },
+      "kw": {
+        "ok": false,
+        "error": "当前歌曲未找到可播链接：wwwweb:kw:320k: HTTP 403；kuwo-direct:320k: 返回的是短片段或提示音"
+      },
+      "kg": {
+        "ok": false,
+        "error": "当前歌曲未找到可播链接：wwwweb:kg:320k: HTTP 403；kg-webapi:320k: 酷狗接口没有返回播放地址；same-song:wwwweb:320k: 没有找到歌名、歌手和版本一致的备用歌曲；same-song:kuwo-direct:320k: 没有找到歌名、歌手和版本一致的备用歌曲；kg-"
+      },
+      "mg": null,
+      "qs": null
+    },
+    "suyin": {
+      "wy": {
+        "ok": false,
+        "error": "获取失败"
+      },
+      "tx": {
+        "ok": false,
+        "error": "所有音质尝试均失败"
+      },
+      "kw": {
+        "ok": true,
+        "verified": true,
+        "ms": 76,
+        "host": "kw-er.kuwo.cn"
+      },
+      "kg": null,
+      "mg": {
+        "ok": false,
+        "error": "未找到咪咕音乐链接"
+      },
+      "qs": null
+    },
+    "huanyin": {
+      "wy": {
+        "ok": true,
+        "verified": false,
+        "ms": 0,
+        "host": "music-dl.sayqz.com"
+      },
+      "tx": {
+        "ok": true,
+        "verified": false,
+        "ms": 0,
+        "host": "music-dl.sayqz.com"
+      },
+      "kw": {
+        "ok": true,
+        "verified": false,
+        "ms": 0,
+        "host": "music-dl.sayqz.com"
+      },
+      "kg": null,
+      "mg": {
+        "ok": false,
+        "error": "咪咕找不到"
+      },
+      "qs": null
+    },
+    "feichangdao": {
+      "wy": {
+        "ok": false,
+        "error": "所有音源均失败"
+      },
+      "tx": {
+        "ok": false,
+        "error": "所有音源均失败"
+      },
+      "kw": {
+        "ok": true,
+        "verified": true,
+        "ms": 57,
+        "host": "kw-er.kuwo.cn"
+      },
+      "kg": {
+        "ok": false,
+        "error": "所有音源均失败"
+      },
+      "mg": {
+        "ok": false,
+        "error": "所有音源均失败"
+      },
+      "qs": {
+        "ok": false,
+        "error": "所有音源均失败"
+      }
+    },
+    "qdy": {
+      "wy": {
+        "ok": true,
+        "verified": false,
+        "ms": 1,
+        "host": "175.27.166.236"
+      },
+      "tx": {
+        "ok": true,
+        "verified": false,
+        "ms": 2,
+        "host": "175.27.166.236"
+      },
+      "kw": {
+        "ok": true,
+        "verified": true,
+        "ms": 2,
+        "host": "musicapi.haitangw.net"
+      },
+      "kg": {
+        "ok": true,
+        "verified": false,
+        "ms": 0,
+        "host": "music.haitangw.cc"
+      },
+      "mg": {
+        "ok": true,
+        "verified": false,
+        "ms": 0,
+        "host": "music.haitangw.cc"
+      },
+      "qs": null
+    },
+    "hyw": {
+      "wy": {
+        "ok": false,
+        "error": "fetch failed"
+      },
+      "tx": {
+        "ok": true,
+        "verified": true,
+        "ms": 417,
+        "host": "isure6.stream.qqmusic.qq.com"
+      },
+      "kw": {
+        "ok": true,
+        "verified": true,
+        "ms": 426,
+        "host": "kw-er.kuwo.cn"
+      },
+      "kg": {
+        "ok": true,
+        "verified": true,
+        "ms": 455,
+        "host": "fs.youthandroid2.kugou.com"
+      },
+      "mg": {
+        "ok": false,
+        "error": "This operation was aborted"
+      },
+      "qs": {
+        "ok": false,
+        "error": "no valid url in upstream json"
+      }
+    },
+    "xinglan": {
+      "wy": {
+        "ok": false,
+        "error": "所有后端均失败（共 9 个）\n网易云官方: 网易云官方: 无数据\nikun网易云: ikun网易云: 未知错误\n笒鬼鬼: 笒鬼鬼: 无数据\n星海主后端: fetch failed\n念心直链: 念心直链: 无数据\nFishAPI: FishAPI: 无数据\nHYWmusic WY: fetch failed\n残像 WY:"
+      },
+      "tx": {
+        "ok": true,
+        "verified": true,
+        "ms": 891,
+        "host": "ws.stream.qqmusic.qq.com"
+      },
+      "kw": {
+        "ok": true,
+        "verified": true,
+        "ms": 287,
+        "host": "other-bj.kuwo.cn"
+      },
+      "kg": {
+        "ok": false,
+        "error": "所有后端均失败（共 11 个）\n海堂KG: 海堂KG: 无数据\nHYWmusic KG: fetch failed\n白姬KG: 请求超时 10000ms\n星海KG: fetch failed\n星海主后端: fetch failed\n长青海棠: 长青海棠: 无数据\n酷狗官方: 酷狗官方: 无数据\n念心KG: 念心KG: "
+      },
+      "mg": {
+        "ok": false,
+        "error": "所有后端均失败（共 7 个）\n云记咪咕(海堂): https://musicserver.haitangw.cc/v1/ -> 客户端授权校验失败，请重新打开 App 后重试 | https://qt.haitangw.net/v1/ -> 客户端授权校验失败，请重新打开 App 后重试\n星海主后端: fetch fa"
+      },
+      "qs": {
+        "ok": false,
+        "error": "所有后端均失败（共 2 个）\n星海汽水主线路: fetch failed\n星海汽水备用线路: 星海汽水备用线路: 未授权用户每日上限 10000 次，今日已用完。请申请密钥后继续使用：https://yy1.zddyr.top/auth/dashboard.php"
+      }
+    },
+    "xingchen": {
+      "wy": {
+        "ok": true,
+        "verified": true,
+        "ms": 681,
+        "host": "m801.music.126.net"
+      },
+      "tx": {
+        "ok": true,
+        "verified": true,
+        "ms": 150,
+        "host": "isure6.stream.qqmusic.qq.com"
+      },
+      "kw": {
+        "ok": true,
+        "verified": true,
+        "ms": 75,
+        "host": "car-bj.kuwo.cn"
+      },
+      "kg": {
+        "ok": true,
+        "verified": true,
+        "ms": 141,
+        "host": "fsdg360.hw.kugou.com"
+      },
+      "mg": {
+        "ok": true,
+        "verified": true,
+        "ms": 629,
+        "host": "car-er.kuwo.cn"
+      },
+      "qs": null
+    }
+  },
+  "merged": {
+    "wy": {
+      "ok": true,
+      "ms": 936,
+      "host": "m801.music.126.net",
+      "verified": true,
+      "httpStatus": 206
+    },
+    "tx": {
+      "ok": true,
+      "ms": 1418,
+      "host": "isure6.stream.qqmusic.qq.com",
+      "verified": true,
+      "httpStatus": 206
+    },
+    "kw": {
+      "ok": true,
+      "ms": 212,
+      "host": "kw-er.kuwo.cn",
+      "verified": true,
+      "httpStatus": 206
+    },
+    "kg": {
+      "ok": true,
+      "ms": 235,
+      "host": "fsdg360.hw.kugou.com",
+      "verified": true,
+      "httpStatus": 206
+    },
+    "mg": {
+      "ok": true,
+      "ms": 3632,
+      "host": "ws.stream.qqmusic.qq.com",
+      "verified": true,
+      "httpStatus": 206
+    },
+    "qs": {
+      "ok": false,
+      "ms": 10001,
+      "verified": false,
+      "httpStatus": 0,
+      "error": "合并取链失败: qs 全部 4 个子源均失败 [hyw:no valid url in upstream json | xinglan:所有后端均失败（共 2 个）\n星海汽水主线路: fetch failed\n星海汽水备用线路: 星海汽水备用线路: 未授权用户每日上限 10000 次，今日已用完。请申请密钥后继续使用："
+    }
+  }
+}

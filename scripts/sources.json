@@ -1,0 +1,57 @@
+[
+  {
+    "key": "cosmic",
+    "file": "vendor/cosmic-v1.0.3.js",
+    "name": "宇宙音源",
+    "upstream": null,
+    "note": "用户提供，Toskysun 1.0.3（guoyue2010/lxmusic- V261220 优质包同版）"
+  },
+  {
+    "key": "qingliang",
+    "file": "vendor/qingliang-latest.js",
+    "name": "轻量音源",
+    "upstream": "https://raw.githubusercontent.com/pdone/lx-music-source/main/qingliang/latest.js"
+  },
+  {
+    "key": "suyin",
+    "file": "vendor/suyin-latest.js",
+    "name": "溯音音源",
+    "upstream": "https://raw.githubusercontent.com/pdone/lx-music-source/main/suyin/latest.js"
+  },
+  {
+    "key": "huanyin",
+    "file": "vendor/huanyin-latest.js",
+    "name": "幻音音源",
+    "upstream": "https://raw.githubusercontent.com/pdone/lx-music-source/main/huanyin/latest.js"
+  },
+  {
+    "key": "feichangdao",
+    "file": "vendor/feichangdao-latest.js",
+    "name": "非常刀",
+    "upstream": "https://raw.githubusercontent.com/pdone/lx-music-source/main/feichangdao/latest.js"
+  },
+  {
+    "key": "qdy",
+    "file": "vendor/qdy-latest.js",
+    "name": "全豆要聚合音源",
+    "upstream": "https://raw.githubusercontent.com/pdone/lx-music-source/main/qdy/latest.js"
+  },
+  {
+    "key": "hyw",
+    "file": "vendor/hyw-latest.js",
+    "name": "HYWmusic公益版",
+    "upstream": "https://raw.githubusercontent.com/pdone/lx-music-source/main/hyw/latest.js"
+  },
+  {
+    "key": "xinglan",
+    "file": "vendor/xinglan-latest.js",
+    "name": "星澜聚合音源",
+    "upstream": "https://raw.githubusercontent.com/pdone/lx-music-source/main/xinglan/latest.js"
+  },
+  {
+    "key": "xingchen",
+    "file": "vendor/xingchen-latest.js",
+    "name": "星尘音源",
+    "upstream": "https://raw.githubusercontent.com/liuyunss/LX-source/master/xingchen.js"
+  }
+]
